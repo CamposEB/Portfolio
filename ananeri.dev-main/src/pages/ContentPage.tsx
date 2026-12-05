@@ -3,6 +3,7 @@ import { ExternalLink, Calendar, MapPin } from 'lucide-react';
 import pagesData from '../data/pages.json';
 import type { PagesData, PageItem, Page } from '../types';
 import { useLanguage } from '../contexts/LanguageContext';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 export function ContentPage() {
   const { pageId } = useParams<{ pageId: string }>();
@@ -48,7 +49,7 @@ export function ContentPage() {
             >
               {item.imageUrl && (
                 <img
-                  src={item.imageUrl}
+                  src={publicAssetUrl(item.imageUrl)}
                   alt={item.title}
                   loading="lazy"
                   className="mb-5 max-h-80 w-full rounded-lg object-cover"

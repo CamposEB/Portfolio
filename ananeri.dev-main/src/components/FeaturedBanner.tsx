@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ExternalLink } from 'lucide-react';
+import { publicAssetUrl } from '../utils/publicAssetUrl';
 
 interface FeaturedBannerProps {
   title: string;
@@ -22,7 +23,7 @@ export function FeaturedBanner({ title, imageUrl, url, description }: FeaturedBa
       <div className="relative h-48 md:h-64 overflow-hidden bg-gradient-to-br from-portfolio-surface-raised to-portfolio-background">
         {!imageError && imageUrl ? (
           <img
-            src={imageUrl}
+            src={publicAssetUrl(imageUrl)}
             alt={title}
             className={`w-full h-full object-cover group-hover:scale-110 transition-transform duration-300 ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}
             onError={() => setImageError(true)}

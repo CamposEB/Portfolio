@@ -69,7 +69,7 @@ function Home() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="min-h-screen bg-portfolio-background relative">
         <Background />
         <Routes>
