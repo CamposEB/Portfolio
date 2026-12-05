@@ -1,0 +1,24 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "backToHome": "← Voltar para a página inicial",
+    "pageNotFound": "Página não encontrada",
+    "pageNotFoundDescription": "A página que você está procurando não existe."
+  },
+  "home": {
+    "featuredContent": "Projetos publicados",
+    "mainLinks": "Explore o portfólio"
+  },
+  "profile": {
+    "bio": "Disponível para novos projetos. Desenvolvedor web: sites, catálogos, aplicações web, apps Android e bots sob medida. Você conta a ideia pelo WhatsApp e recebe o valor antes de começar."
+  },
+  "contentPage": {
+    "viewMore": "Abrir link",
+    "video": "Vídeo",
+    "slides": "Apresentação",
+    "github": "GitHub"
+  },
+  "footer": {
+    "copyright": "© Rafael Campos · Campos Web. Todos os direitos reservados."
+  }
+}

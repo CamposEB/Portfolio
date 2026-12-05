@@ -1,0 +1,146 @@
+{
+  "projetos": {
+    "title": "Projetos no ar",
+    "description": "Projetos publicados de sites, aplicações, apps Android e automações.",
+    "items": [
+      {
+        "title": "Solar Viva Viva",
+        "description": "Site institucional para um castelo de festas em São Gonçalo. Inclui galeria dinâmica, comunicados, letreiro animado, promoções e um painel administrativo completo (CMS) para a proprietária atualizar o site sem precisar de programador. Desafio: destacar a arquitetura do castelo e permitir que a proprietária gerencie o conteúdo sem custos mensais altos de plataformas prontas. Solução: site estático na Cloudflare Pages integrado com Workers, D1 e R2; inclui troca de temas sazonais, galeria gerenciável e painel administrativo.",
+        "url": "https://solarvivaviva.com.br",
+        "technologies": ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "Cloudflare D1", "Cloudflare R2", "Cloudflare Workers"],
+        "imageUrl": "/solar-viva-viva.webp"
+      },
+      {
+        "title": "Destiny: baixador de vídeos e áudios",
+        "description": "Aplicativo Android gratuito e de código aberto para baixar vídeo ou só o áudio (MP3 ou M4A) de mais de 1000 sites, com o motor yt-dlp. Sem anúncios, sem conta e sem rastreamento. Use apenas para conteúdo que você tem direito de baixar. Desafio: oferecer uma experiência simples sobre um motor poderoso, mantendo tudo privado no aparelho. Solução: construído sobre o Seal, com visual próprio em Jetpack Compose, tema escuro, atualização dentro do app e um site de download com o APK para cada arquitetura.",
+        "url": "https://destiny.rafaelcamposcontato7.workers.dev/",
+        "githubUrl": "https://github.com/CamposEB/app-downloader",
+        "technologies": ["Kotlin", "Jetpack Compose", "yt-dlp", "Android 7.0+"],
+        "imageUrl": "/destiny-app.webp"
+      },
+      {
+        "title": "Dominique Modas",
+        "description": "Vitrine digital de moda infantil no Rio de Janeiro, com atendimento e fechamento de pedido pelo WhatsApp. Desafio: vender moda infantil mantendo o atendimento próximo, sem a complexidade de um e-commerce tradicional. Solução: catálogo com filtros por categoria e tamanho e lista de favoritos; o cliente escolhe as peças e chama a loja com a conversa já encaminhada.",
+        "url": "https://dominique.rafaelcamposcontato7.workers.dev/",
+        "technologies": ["HTML", "CSS", "JavaScript", "Cloudflare"],
+        "imageUrl": "/dominique.webp"
+      },
+      {
+        "title": "Página surpresa de aniversário",
+        "description": "Página interativa que abre com o nome da pessoa homenageada e revela a mensagem quando ela toca no selo. Personalizada com nome, fotos e mensagens.",
+        "url": "https://camposeb.github.io/Presente-Anivers-rio/",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "imageUrl": "/aniversario.webp"
+      },
+      {
+        "title": "Destiny Bot",
+        "description": "Bot para WhatsApp com comandos interativos, jogos, entretenimento, conteúdo de anime e ferramentas de administração de grupos.",
+        "url": "https://github.com/CamposEB/Destiny-bot",
+        "technologies": ["JavaScript", "Node.js"],
+        "imageUrl": "/destiny-bot.webp"
+      },
+      {
+        "title": "Sítio Recanto das Garças",
+        "description": "Site para o Sítio Recanto das Garças, espaço para eventos em Itaboraí–RJ, com jardim, piscina e áreas cobertas.",
+        "url": "https://recanto-das-garcas.rafaelcamposcontato7.workers.dev/",
+        "imageUrl": "/recanto-das-garcas.webp"
+      }
+    ]
+  },
+  "sobre": {
+    "title": "Quem vai construir o seu projeto",
+    "description": "Sou Rafael Campos, desenvolvedor web. Você fala direto comigo, sem agência no meio: da conversa no WhatsApp até o projeto publicado. Escrevo os sites à mão, em HTML, CSS e JavaScript, para carregarem rápido e não dependerem de plataforma paga. Quando o projeto pede servidor, uso Node.js e Cloudflare. Também desenvolvo apps Android, como o Destiny, e bots, como o Destiny Bot.",
+    "items": [
+      {
+        "title": "Tecnologias",
+        "description": "Tecnologias e serviços usados nos projetos.",
+        "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Kotlin", "Cloudflare", "WhatsApp"]
+      },
+      {
+        "title": "Dados do portfólio",
+        "description": "6 projetos publicados. 7 tecnologias na stack. R$ 0 de mensalidade de plataforma. 100% sob medida."
+      }
+    ]
+  },
+  "servicos": {
+    "title": "O que eu faço",
+    "description": "Projetos sob medida, com valor combinado antes de começar.",
+    "items": [
+      {
+        "title": "Sites e landing pages",
+        "description": "Páginas com um objetivo claro: levar o visitante a chamar no WhatsApp, preencher um formulário ou comprar. Para restaurantes, lojas e prestadores de serviço. Também faço sites de aniversário, pedido de namoro e convite de casamento.",
+        "url": "https://wa.me/5521993267426?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20site%20ou%20landing%20page."
+      },
+      {
+        "title": "Catálogos",
+        "description": "Vitrine de produtos com filtros e favoritos. O cliente escolhe e fecha o pedido direto no WhatsApp, sem criar conta.",
+        "url": "https://wa.me/5521993267426?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20cat%C3%A1logo%20de%20produtos."
+      },
+      {
+        "title": "Aplicações web e apps",
+        "description": "Painéis, calculadoras, sistemas e aplicativos Android sob medida para resolver uma tarefa específica do seu dia a dia.",
+        "url": "https://wa.me/5521993267426?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20aplica%C3%A7%C3%A3o%20web%20ou%20app."
+      },
+      {
+        "title": "Bots e automações",
+        "description": "Bots para WhatsApp e comunidades, com comandos interativos e automações que poupam o seu tempo.",
+        "url": "https://wa.me/5521993267426?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20bot%20ou%20automa%C3%A7%C3%A3o."
+      }
+    ]
+  },
+  "como-funciona": {
+    "title": "Da ideia ao projeto no ar",
+    "description": "Etapas combinadas antes do início do desenvolvimento.",
+    "items": [
+      {
+        "title": "1. Você conta a ideia",
+        "description": "Pelo WhatsApp, do seu jeito. Eu entendo o que você precisa."
+      },
+      {
+        "title": "2. Combinamos tudo",
+        "description": "Funcionalidades, visual, valor e prazo definidos antes de começar."
+      },
+      {
+        "title": "3. Eu desenvolvo e entrego",
+        "description": "Construo, testo no celular e no computador, e entrego com as orientações."
+      }
+    ]
+  },
+  "duvidas": {
+    "title": "Dúvidas comuns",
+    "description": "Respostas sobre orçamento, prazos, hospedagem e manutenção.",
+    "items": [
+      {
+        "title": "Quanto custa?",
+        "description": "Depende do tipo de projeto, das funcionalidades e da complexidade. Conte a ideia e eu informo o valor antes de começarmos."
+      },
+      {
+        "title": "Quanto tempo leva?",
+        "description": "Varia conforme a complexidade e é combinado antes do início."
+      },
+      {
+        "title": "E a hospedagem?",
+        "description": "Sites estáticos podem ter hospedagem simples ou gratuita. Aplicações com servidor podem ter custo mensal. Domínio e serviços de terceiros entram no escopo combinado."
+      },
+      {
+        "title": "Você faz aplicativos para Android?",
+        "description": "Sim. O Destiny, que está nos projetos, é um app Android meu. Conte a ideia e eu digo se ela cabe como app, como site ou como os dois."
+      },
+      {
+        "title": "Posso pedir ajustes depois da entrega?",
+        "description": "Ajustes e manutenção são combinados junto com o escopo, antes de fechar o projeto."
+      }
+    ]
+  },
+  "contato": {
+    "title": "Conte o que você quer criar",
+    "description": "Eu respondo pelo WhatsApp e você recebe o valor antes de decidir. Para facilitar, informe seu nome, tipo de projeto (site ou landing page, catálogo de produtos, aplicação web, app Android, bot ou outro), prazo desejado (esta semana, neste mês ou sem pressa) e sua ideia.",
+    "items": [
+      {
+        "title": "Chamar no WhatsApp",
+        "description": "O WhatsApp abre com a mensagem pronta. Nada é salvo neste site.",
+        "url": "https://wa.me/5521993267426?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto."
+      }
+    ]
+  }
+}

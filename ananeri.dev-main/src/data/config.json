@@ -1,0 +1,92 @@
+{
+  "profile": {
+    "name": "Rafael Campos",
+    "avatarUrl": "/perfil.png"
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/CamposEB"
+    },
+    {
+      "platform": "WhatsApp",
+      "url": "https://wa.me/5521993267426"
+    }
+  ],
+  "mainLinks": [
+    {
+      "name": "Projetos",
+      "url": "/projetos",
+      "description": "Veja os projetos publicados.",
+      "icon": "external"
+    },
+    {
+      "name": "Sobre mim",
+      "url": "/sobre",
+      "description": "Conheça meu trabalho e as tecnologias que uso.",
+      "icon": "external"
+    },
+    {
+      "name": "Serviços",
+      "url": "/servicos",
+      "description": "Sites, catálogos, aplicações, apps e bots sob medida.",
+      "icon": "external"
+    },
+    {
+      "name": "Como funciona",
+      "url": "/como-funciona",
+      "description": "Da ideia ao projeto publicado.",
+      "icon": "external"
+    },
+    {
+      "name": "Dúvidas comuns",
+      "url": "/duvidas",
+      "description": "Respostas sobre orçamento, prazo e entrega.",
+      "icon": "external"
+    },
+    {
+      "name": "Contato",
+      "url": "/contato",
+      "description": "Fale pelo WhatsApp e receba o valor antes de começar.",
+      "icon": "external"
+    }
+  ],
+  "featuredContent": [
+    {
+      "title": "Solar Viva Viva",
+      "imageUrl": "/solar-viva-viva.webp",
+      "url": "https://solarvivaviva.com.br",
+      "description": "Site para casa de festas com CMS próprio para gerenciar conteúdos, fotos, textos e temas sazonais."
+    },
+    {
+      "title": "Destiny: baixador de vídeos e áudios",
+      "imageUrl": "/destiny-app.webp",
+      "url": "https://destiny.rafaelcamposcontato7.workers.dev/",
+      "description": "App Android gratuito e de código aberto para baixar vídeos e áudios de mais de 1000 sites."
+    },
+    {
+      "title": "Dominique Modas",
+      "imageUrl": "/dominique.webp",
+      "url": "https://dominique.rafaelcamposcontato7.workers.dev/",
+      "description": "Catálogo de moda infantil com filtros, favoritos e pedido direto pelo WhatsApp."
+    },
+    {
+      "title": "Página surpresa de aniversário",
+      "imageUrl": "/aniversario.webp",
+      "url": "https://camposeb.github.io/Presente-Anivers-rio/",
+      "description": "Página interativa de aniversário, personalizada com nome, fotos e mensagens."
+    },
+    {
+      "title": "Destiny Bot",
+      "imageUrl": "/destiny-bot.webp",
+      "url": "https://github.com/CamposEB/Destiny-bot",
+      "description": "Bot de WhatsApp com comandos interativos, jogos e ferramentas de administração de grupos."
+    },
+    {
+      "title": "Sítio Recanto das Garças",
+      "imageUrl": "/recanto-das-garcas.webp",
+      "url": "https://recanto-das-garcas.rafaelcamposcontato7.workers.dev/",
+      "description": "Site para espaço de eventos em Itaboraí–RJ, com jardim, piscina e áreas cobertas."
+    }
+  ]
+}
