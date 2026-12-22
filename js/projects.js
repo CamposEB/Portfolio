@@ -48,6 +48,20 @@ const PROJECTS = [
     pedido: "Quero um site com painel próprio"
   },
   {
+    nome: "Espaço Branco Eventos",
+    tipo: "site",
+    categoria: "Site para espaço de eventos",
+    resumo: "Site em domínio próprio para espaço de eventos em Itaipuaçu, com galeria, mapa e orçamento pelo WhatsApp.",
+    descricao: "Site para o Espaço Branco, em Itaipuaçu, Maricá–RJ, publicado no domínio próprio espacobrancoeventos.com.br. Seções para casamentos, 15 anos, aniversários e confraternizações com fotos reais do espaço, galeria organizada, localização no mapa e formulário de orçamento que chega direto no WhatsApp.",
+    desafio: "O espaço só era encontrado pelo Instagram, sem site nem domínio próprio para passar confiança e aparecer nas buscas do Google.",
+    solucao: "Site rápido hospedado na Cloudflare, com domínio próprio, SEO, ficha do Google trabalhada e botão de WhatsApp em destaque no celular.",
+    tech: ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "SEO"],
+    imagem: "https://espacobrancoeventos.com.br/assets/og-capa.jpg",
+    url: "https://espacobrancoeventos.com.br/",
+    acao: "Visitar o site",
+    pedido: "Quero um site parecido"
+  },
+  {
     nome: "Destiny: baixador de vídeos e áudios",
     tipo: "app",
     categoria: "App Android",

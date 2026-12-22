@@ -65,6 +65,12 @@
       "description": "Site para casa de festas com CMS próprio para gerenciar conteúdos, fotos, textos e temas sazonais."
     },
     {
+      "title": "Espaço Branco Eventos",
+      "imageUrl": "https://espacobrancoeventos.com.br/assets/og-capa.jpg",
+      "url": "https://espacobrancoeventos.com.br/",
+      "description": "Site para espaço de eventos em Itaipuaçu, Maricá, com domínio próprio, galeria, mapa e orçamento direto pelo WhatsApp."
+    },
+    {
       "title": "Destiny: baixador de vídeos e áudios",
       "imageUrl": "/destiny-app.webp",
       "url": "https://destiny.rafaelcamposcontato7.workers.dev/",

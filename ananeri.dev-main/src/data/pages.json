@@ -33,6 +33,19 @@
         "imageUrl": "/solar-viva-viva.webp"
       },
       {
+        "title": "Espaço Branco Eventos",
+        "description": "Site para o Espaço Branco, espaço de eventos em Itaipuaçu, Maricá–RJ, publicado no domínio próprio espacobrancoeventos.com.br. Seções para casamentos, 15 anos, aniversários e confraternizações com fotos reais do espaço, galeria organizada, localização no mapa e formulário de orçamento que chega direto no WhatsApp. Hospedado na Cloudflare, com SEO e ficha do Google trabalhados para ser encontrado nas buscas.",
+        "url": "https://espacobrancoeventos.com.br/",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Cloudflare Pages",
+          "SEO"
+        ],
+        "imageUrl": "https://espacobrancoeventos.com.br/assets/og-capa.jpg"
+      },
+      {
         "title": "Destiny: baixador de vídeos e áudios",
         "description": "Aplicativo Android gratuito e de código aberto para baixar vídeo ou só o áudio (MP3 ou M4A) de mais de 1000 sites, com o motor yt-dlp. Sem anúncios, sem conta e sem rastreamento. Use apenas para conteúdo que você tem direito de baixar. Desafio: oferecer uma experiência simples sobre um motor poderoso, mantendo tudo privado no aparelho. Solução: construído sobre o Seal, com visual próprio em Jetpack Compose, tema escuro, atualização dentro do app e um site de download com o APK para cada arquitetura.",
         "url": "https://destiny.rafaelcamposcontato7.workers.dev/",
