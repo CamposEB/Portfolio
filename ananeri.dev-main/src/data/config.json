@@ -71,6 +71,12 @@
       "description": "Site para espaço de eventos em Itaipuaçu, Maricá, com domínio próprio, galeria, mapa e orçamento direto pelo WhatsApp."
     },
     {
+      "title": "Guia Leonida BR",
+      "imageUrl": "/guialeonida.webp",
+      "url": "https://guialeonida.com.br/",
+      "description": "Portal de informações do GTA VI: dicas, códigos interativos, finais, checklist de 100% com progresso salvo, curiosidades e versão em português e inglês."
+    },
+    {
       "title": "Destiny: baixador de vídeos e áudios",
       "imageUrl": "/destiny-app.webp",
       "url": "https://destiny.rafaelcamposcontato7.workers.dev/",
@@ -81,12 +87,6 @@
       "imageUrl": "/dominique.webp",
       "url": "https://dominique.rafaelcamposcontato7.workers.dev/",
       "description": "Catálogo de moda infantil com filtros, favoritos e pedido direto pelo WhatsApp."
-    },
-    {
-      "title": "Página surpresa de aniversário",
-      "imageUrl": "/aniversario.webp",
-      "url": "https://camposeb.github.io/Presente-Anivers-rio/",
-      "description": "Página interativa de aniversário, personalizada com nome, fotos e mensagens."
     },
     {
       "title": "Destiny Bot",

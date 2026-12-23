@@ -46,6 +46,19 @@
         "imageUrl": "https://espacobrancoeventos.com.br/assets/og-capa.jpg"
       },
       {
+        "title": "Guia Leonida BR",
+        "description": "Portal de informações do GTA VI em português e inglês: dicas, códigos com busca e filtro, os 8 finais, checklist de 100% com progresso salvo no navegador, curiosidades, capturas e enciclopédia. Site rápido, feito à mão, com SEO trabalhado para aparecer nas buscas do Google.",
+        "url": "https://guialeonida.com.br/",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "SEO",
+          "Cloudflare"
+        ],
+        "imageUrl": "/guialeonida.webp"
+      },
+      {
         "title": "Destiny: baixador de vídeos e áudios",
         "description": "Aplicativo Android gratuito e de código aberto para baixar vídeo ou só o áudio (MP3 ou M4A) de mais de 1000 sites, com o motor yt-dlp. Sem anúncios, sem conta e sem rastreamento. Use apenas para conteúdo que você tem direito de baixar. Desafio: oferecer uma experiência simples sobre um motor poderoso, mantendo tudo privado no aparelho. Solução: construído sobre o Seal, com visual próprio em Jetpack Compose, tema escuro, atualização dentro do app e um site de download com o APK para cada arquitetura.",
         "url": "https://destiny.rafaelcamposcontato7.workers.dev/",
@@ -69,17 +82,6 @@
           "Cloudflare"
         ],
         "imageUrl": "/dominique.webp"
-      },
-      {
-        "title": "Página surpresa de aniversário",
-        "description": "Página interativa que abre com o nome da pessoa homenageada e revela a mensagem quando ela toca no selo. Personalizada com nome, fotos e mensagens.",
-        "url": "https://camposeb.github.io/Presente-Anivers-rio/",
-        "technologies": [
-          "HTML",
-          "CSS",
-          "JavaScript"
-        ],
-        "imageUrl": "/aniversario.webp"
       },
       {
         "title": "Destiny Bot",
