@@ -62,6 +62,20 @@ const PROJECTS = [
     pedido: "Quero um site parecido"
   },
   {
+    nome: "Guia Leonida BR",
+    tipo: "site",
+    categoria: "Portal de conteúdo · GTA VI",
+    resumo: "Portal de informações do GTA VI: dicas, códigos interativos, finais, 100% com progresso salvo e curiosidades, em português e inglês.",
+    descricao: "Portal de informações do GTA VI em português e inglês: dicas, códigos com busca e filtro, os 8 finais, checklist de 100% com progresso salvo no navegador, curiosidades, capturas e enciclopédia. Site rápido, feito à mão, com SEO trabalhado para aparecer nas buscas do Google.",
+    desafio: "Organizar um volume grande de informações do jogo em um site leve, fácil de navegar no celular e que o Google consiga encontrar.",
+    solucao: "Páginas estáticas rápidas com busca global, códigos filtráveis, progresso do 100% salvo localmente e versão completa em inglês com seletor de idioma.",
+    tech: ["HTML", "CSS", "JavaScript", "SEO", "Cloudflare"],
+    imagem: "assets/guialeonida.webp",
+    url: "https://guialeonida.com.br/",
+    acao: "Visitar o site",
+    pedido: "Quero um portal parecido"
+  },
+  {
     nome: "Destiny: baixador de vídeos e áudios",
     tipo: "app",
     categoria: "App Android",
@@ -89,17 +103,6 @@ const PROJECTS = [
     imagem: "assets/dominique.webp",
     url: "https://dominique.rafaelcamposcontato7.workers.dev/",
     pedido: "Quero um catálogo parecido"
-  },
-  {
-    nome: "Página surpresa de aniversário",
-    tipo: "site",
-    categoria: "Demonstração",
-    resumo: "Página interativa de aniversário, personalizada com nome, fotos e mensagens.",
-    descricao: "Página interativa que abre com o nome da pessoa homenageada e revela a mensagem quando ela toca no selo. Eu personalizo com nome, fotos e mensagens.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    imagem: "assets/aniversario.webp",
-    url: "https://camposeb.github.io/Presente-Anivers-rio/",
-    pedido: "Quero uma página surpresa"
   },
   {
     nome: "Destiny Bot",
