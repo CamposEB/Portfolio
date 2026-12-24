@@ -62,6 +62,20 @@ const PROJECTS = [
     pedido: "Quero um site parecido"
   },
   {
+    nome: "Sítio da Paz Itaguaí",
+    tipo: "site",
+    categoria: "Site para retiros de igrejas",
+    resumo: "Site em domínio próprio para retiros, encontros e congressos de igrejas em Itaguaí, com pacotes, galeria e orçamento pelo WhatsApp.",
+    descricao: "Site para o Sítio da Paz, em Itaguaí–RJ, espaço de retiros, encontros, congressos e acampamentos para igrejas, publicado no domínio próprio sitiodapazitaguai.com.br. Apresenta estrutura, dormitórios, suítes pastorais, pacotes de 1 dia e final de semana, galeria com fotos reais e orçamento direto pelo WhatsApp.",
+    desafio: "O sítio recebia pedidos só pelo Instagram, sem uma página completa para as igrejas conhecerem estrutura, pacotes e capacidade antes de chamar.",
+    solucao: "Site rápido na Cloudflare com domínio próprio, pacotes detalhados, galeria organizada, localização no mapa, SEO e botão de WhatsApp em destaque no celular.",
+    tech: ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "SEO"],
+    imagem: "https://sitiodapazitaguai.com.br/img/og-capa.jpg",
+    url: "https://sitiodapazitaguai.com.br/",
+    acao: "Visitar o site",
+    pedido: "Quero um site parecido"
+  },
+  {
     nome: "Guia Leonida BR",
     tipo: "site",
     categoria: "Portal de conteúdo · GTA VI",

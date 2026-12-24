@@ -46,6 +46,19 @@
         "imageUrl": "https://espacobrancoeventos.com.br/assets/og-capa.jpg"
       },
       {
+        "title": "Sítio da Paz Itaguaí",
+        "description": "Site para o Sítio da Paz, em Itaguaí–RJ, espaço de retiros, encontros, congressos e acampamentos para igrejas, publicado no domínio próprio sitiodapazitaguai.com.br. Apresenta estrutura, dormitórios climatizados, suítes pastorais, pacotes de 1 dia e final de semana, galeria com fotos reais, localização no mapa e orçamento direto pelo WhatsApp. Hospedado na Cloudflare, com SEO trabalhado para ser encontrado nas buscas.",
+        "url": "https://sitiodapazitaguai.com.br/",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Cloudflare Pages",
+          "SEO"
+        ],
+        "imageUrl": "https://sitiodapazitaguai.com.br/img/og-capa.jpg"
+      },
+      {
         "title": "Guia Leonida BR",
         "description": "Portal de informações do GTA VI em português e inglês: dicas, códigos com busca e filtro, os 8 finais, checklist de 100% com progresso salvo no navegador, curiosidades, capturas e enciclopédia. Site rápido, feito à mão, com SEO trabalhado para aparecer nas buscas do Google.",
         "url": "https://guialeonida.com.br/",
