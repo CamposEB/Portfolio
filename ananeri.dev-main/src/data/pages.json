@@ -59,6 +59,19 @@
         "imageUrl": "https://sitiodapazitaguai.com.br/img/og-capa.jpg"
       },
       {
+        "title": "Beach 53 Eventos",
+        "description": "Site para o Beach 53 Eventos, espaço de festas em Itaipuaçu, Maricá–RJ, publicado no domínio próprio beach53eventos.com.br. Apresenta estrutura para até 80 pessoas em salão coberto, piscina, área kids, galeria com fotos reais, aluguel de equipamentos, localização no mapa e orçamento direto pelo WhatsApp. Hospedado na Cloudflare, com SEO trabalhado para ser encontrado nas buscas.",
+        "url": "https://beach53eventos.com.br/",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Cloudflare Pages",
+          "SEO"
+        ],
+        "imageUrl": "https://beach53eventos.com.br/og-capa.jpg"
+      },
+      {
         "title": "Guia Leonida BR",
         "description": "Portal de informações do GTA VI em português e inglês: dicas, códigos com busca e filtro, os 8 finais, checklist de 100% com progresso salvo no navegador, curiosidades, capturas e enciclopédia. Site rápido, feito à mão, com SEO trabalhado para aparecer nas buscas do Google.",
         "url": "https://guialeonida.com.br/",

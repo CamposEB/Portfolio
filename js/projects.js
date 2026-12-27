@@ -76,6 +76,20 @@ const PROJECTS = [
     pedido: "Quero um site parecido"
   },
   {
+    nome: "Beach 53 Eventos",
+    tipo: "site",
+    categoria: "Site para espaço de eventos",
+    resumo: "Site em domínio próprio para espaço de eventos em Itaipuaçu, com galeria, mapa e orçamento pelo WhatsApp.",
+    descricao: "Site para o Beach 53 Eventos, em Itaipuaçu, Maricá–RJ, publicado no domínio próprio beach53eventos.com.br. Apresenta salão coberto para até 80 pessoas, piscina, área kids, galeria com fotos reais, aluguel de equipamentos, localização no mapa e orçamento direto pelo WhatsApp.",
+    desafio: "O espaço dependia só do Instagram e do Google, sem site nem domínio próprio para apresentar estrutura, fotos e localização.",
+    solucao: "Site rápido na Cloudflare com domínio próprio, galeria organizada, localização precisa no mapa, SEO e botão de WhatsApp em destaque no celular.",
+    tech: ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "SEO"],
+    imagem: "https://beach53eventos.com.br/og-capa.jpg",
+    url: "https://beach53eventos.com.br/",
+    acao: "Visitar o site",
+    pedido: "Quero um site parecido"
+  },
+  {
     nome: "Guia Leonida BR",
     tipo: "site",
     categoria: "Portal de conteúdo · GTA VI",
