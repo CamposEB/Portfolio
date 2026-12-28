@@ -9,6 +9,10 @@ interface FeaturedBannerProps {
   description?: string;
 }
 
+// As capas dos projetos ja trazem nome e chamada na propria imagem.
+// Por isso o card mostra so a foto, sem titulo/descricao por cima
+// (evita texto sobre texto). Titulo e descricao ficam acessiveis
+// para leitores de tela e no atributo title.
 export function FeaturedBanner({ title, imageUrl, url, description }: FeaturedBannerProps) {
   const [imageError, setImageError] = useState(false);
   const [imageLoaded, setImageLoaded] = useState(false);
@@ -18,32 +22,30 @@ export function FeaturedBanner({ title, imageUrl, url, description }: FeaturedBa
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group block relative overflow-hidden rounded-lg border border-portfolio-border hover:border-portfolio-accent transition-all duration-300 hover:scale-105 hover:shadow-xl"
+      aria-label={description ? `${title} — ${description}` : title}
+      title={title}
+      className="group block relative overflow-hidden rounded-xl border border-portfolio-border bg-portfolio-surface shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-portfolio-accent hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-portfolio-accent"
     >
-      <div className="relative h-48 md:h-64 overflow-hidden bg-gradient-to-br from-portfolio-surface-raised to-portfolio-background">
+      <div className="relative aspect-[1200/630] w-full overflow-hidden bg-gradient-to-br from-portfolio-surface-raised to-portfolio-background">
         {!imageError && imageUrl ? (
           <img
             src={publicAssetUrl(imageUrl)}
-            alt={title}
-            className={`w-full h-full object-cover group-hover:scale-110 transition-transform duration-300 ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            className={`h-full w-full object-cover transition-all duration-500 group-hover:scale-[1.03] ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}
             onError={() => setImageError(true)}
             onLoad={() => setImageLoaded(true)}
           />
         ) : (
-          <div className="w-full h-full bg-gray-700 flex items-center justify-center">
-            <ExternalLink className="w-16 h-16 md:w-20 md:h-20 text-white opacity-50" />
+          <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gray-700 px-6 text-center">
+            <ExternalLink className="h-12 w-12 text-white opacity-60" />
+            <span className="text-lg font-bold text-white">{title}</span>
+            {description && <span className="text-sm text-gray-200">{description}</span>}
           </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 p-6">
-          <h3 className="text-xl md:text-2xl font-bold text-white mb-2 group-hover:text-portfolio-accent-light transition-colors">
-            {title}
-          </h3>
-          {description && (
-            <p className="text-sm text-gray-200 line-clamp-2">{description}</p>
-          )}
-        </div>
       </div>
+      <span className="sr-only">{title}</span>
     </a>
   );
 }
