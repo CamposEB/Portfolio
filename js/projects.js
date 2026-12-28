@@ -42,7 +42,7 @@ const PROJECTS = [
     desafio: "Criar uma presença online elegante que destacasse a arquitetura única (um castelo) e permitisse que a proprietária gerenciasse todo o conteúdo sozinha, sem custos mensais altos de plataformas de CMS prontas.",
     solucao: "Desenvolvimento de um site estático de alta performance na Cloudflare Pages, integrado com Workers, banco D1 e R2 para criar um CMS personalizado. Inclui troca de temas visuais (Natal, Ano Novo), galeria gerenciável e painel administrativo seguro.",
     tech: ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "Cloudflare D1", "Cloudflare R2", "Cloudflare Workers"],
-    imagem: "assets/solar-viva-viva.webp",
+    imagem: "assetshttps://solarvivaviva.com.br/assets/fachada-castelo.webp",
     url: "https://solarvivaviva.com.br",
     acao: "Visitar o site",
     pedido: "Quero um site com painel próprio"
